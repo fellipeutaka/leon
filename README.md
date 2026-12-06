@@ -22,7 +22,11 @@ npx github:fellipeutaka/leon add --skill commit-work --skill shadcn-dream --agen
 npx skills update --project
 ```
 
-Use `--global` to install for the selected agents across projects. The wrapper requires Node.js 22.20 or newer.
+In a terminal, Leon asks where to install after you select the agents. When the
+agents use different skills directories, Leon offers a shared copy with symlinks
+or independent copies. Use `--global` or `--copy` to set either choice on the
+command line, or `--yes` to use the installation defaults. The wrapper requires
+Node.js 22.20 or newer.
 
 The native command installs the copies published in this repository:
 
