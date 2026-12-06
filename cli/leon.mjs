@@ -36,7 +36,7 @@ async function main() {
     throw new Error('Expected leon add. Run leon --help for usage.');
   }
 
-  const catalog = JSON.parse(readFileSync(new URL('../dist/catalog.json', import.meta.url), 'utf8'));
+  const catalog = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url), 'utf8'));
   const requested = new Set(values.skill);
   const known = new Set(catalog.map(skill => skill.name));
   const unknown = [...requested].filter(name => name !== '*' && !known.has(name));

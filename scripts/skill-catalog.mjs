@@ -8,8 +8,8 @@ const target = join(root, '.claude-plugin/marketplace.json');
 
 try {
   const args = process.argv.slice(2);
-  if (args.length > 1 || args.some(arg => !['--check', '--stdout', '--wrapper'].includes(arg))) {
-    throw new Error('Usage: node scripts/skill-catalog.mjs [--check | --stdout | --wrapper]');
+  if (args.length > 1 || args.some(arg => !['--check', '--stdout', '--wrapper', '--check-wrapper'].includes(arg))) {
+    throw new Error('Usage: node scripts/skill-catalog.mjs [--check | --stdout | --wrapper | --check-wrapper]');
   }
   const config = JSON.parse(readFileSync(join(root, 'skills.sh.json'), 'utf8'));
   const paths = new Map();
@@ -38,7 +38,7 @@ try {
     return { name, description: group.description, source: './', strict: false, skills };
   });
   const output = JSON.stringify({ name: 'leon', owner: { name: 'fellipeutaka' }, plugins }, null, 2) + '\n';
-  if (args.includes('--wrapper')) {
+  if (args.includes('--wrapper') || args.includes('--check-wrapper')) {
     const { parse } = await import('yaml');
     const readJson = file => JSON.parse(readFileSync(join(root, file), 'utf8'));
     const upstream = new Map();
@@ -81,8 +81,17 @@ try {
     catalog.sort((a, b) =>
       groupOrder.indexOf(a.group) - groupOrder.indexOf(b.group) || a.name.localeCompare(b.name)
     );
-    mkdirSync(join(root, 'dist'), { recursive: true });
-    writeFileSync(join(root, 'dist/catalog.json'), JSON.stringify(catalog));
+    const catalogPath = join(root, 'cli/catalog.json');
+    const catalogOutput = JSON.stringify(catalog, null, 2) + '\n';
+    if (args.includes('--check-wrapper')) {
+      if (!existsSync(catalogPath) || readFileSync(catalogPath, 'utf8') !== catalogOutput) {
+        throw new Error('Wrapper catalog is missing or stale. Run npm run catalog:generate.');
+      }
+      console.log(`Wrapper catalog valid: ${catalog.length} skills.`);
+    } else {
+      writeFileSync(catalogPath, catalogOutput);
+      console.log('Updated cli/catalog.json.');
+    }
   } else if (args.includes('--stdout')) {
     process.stdout.write(output);
   } else if (args.includes('--check')) {
