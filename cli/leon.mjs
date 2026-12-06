@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { detectAgents, getSupportedAgents, installSkills, resolveSource } from 'skills';
 import { pc } from './vendor/color.mjs';
-import { searchMultiselect } from './vendor/search-multiselect.mjs';
+import { searchMultiselect, select } from './vendor/search-multiselect.mjs';
 
 const help = `Usage: leon add [options]
 
@@ -11,7 +11,8 @@ const help = `Usage: leon add [options]
   --skill <name>          Select a skill by name (repeatable, '*' selects all)
   --agent <id>            Install for this agent (repeatable)
   -g, --global            Install in the user's global skills directories
-  -y, --yes               Use the detected agents without prompting
+  --copy                  Copy skills to each agent's directory
+  -y, --yes               Use detected agents and default installation options
   -h, --help              Show this help`;
 
 const interactive = process.stdin.isTTY && process.stdout.isTTY;
@@ -24,6 +25,7 @@ async function main() {
       skill: { type: 'string', multiple: true },
       agent: { type: 'string', multiple: true },
       global: { type: 'boolean', short: 'g' },
+      copy: { type: 'boolean' },
       yes: { type: 'boolean', short: 'y' },
       help: { type: 'boolean', short: 'h' },
     },
@@ -56,7 +58,7 @@ async function main() {
     return;
   }
 
-  const scope = values.global ? 'global' : 'project';
+  let scope = values.global ? 'global' : 'project';
   const supported = getSupportedAgents().filter(agent => !values.global || agent.globalSkillsDir);
   const invalidAgents = (values.agent ?? []).filter(id => !supported.some(agent => agent.id === id));
   if (invalidAgents.length) throw new Error(`Unsupported agents for ${scope} install: ${invalidAgents.join(', ')}`);
@@ -101,6 +103,37 @@ async function main() {
   }
   if (typeof agents === 'symbol') return;
 
+  const promptForInstallOptions = interactive && !values.yes;
+  const targets = supported.filter(agent => agents.includes(agent.id));
+  if (promptForInstallOptions && !values.global && targets.some(agent => agent.globalSkillsDir)) {
+    const choice = await select('Installation scope', [
+      { value: 'project', label: 'Project', hint: 'Install in current directory (committed with your project)' },
+      { value: 'global', label: 'Global', hint: 'Install in home directory (available across all projects)' },
+    ]);
+    if (typeof choice === 'symbol') return;
+    scope = choice;
+  }
+
+  const installTargets = targets.filter(agent => scope === 'project' || agent.globalSkillsDir);
+  if (installTargets.length !== targets.length) {
+    const skipped = targets.filter(agent => !agent.globalSkillsDir);
+    if (values.agent) {
+      throw new Error(`Unsupported agents for global install: ${skipped.map(agent => agent.id).join(', ')}`);
+    }
+    console.log(pc.dim(`Skipping ${skipped.map(agent => agent.name).join(', ')}: no global skills directory`));
+    agents = installTargets.map(agent => agent.id);
+  }
+
+  let mode = values.copy ? 'copy' : undefined;
+  const uniqueDirs = new Set(installTargets.map(agent => agent.projectSkillsDir));
+  if (promptForInstallOptions && !values.copy && uniqueDirs.size > 1) {
+    mode = await select('Installation method', [
+      { value: 'symlink', label: 'Symlink (Recommended)', hint: 'Single source of truth, easy updates' },
+      { value: 'copy', label: 'Copy to all agents', hint: 'Independent copies for each agent' },
+    ]);
+    if (typeof mode === 'symbol') return;
+  }
+
   const batches = new Map();
   for (const skill of selected) {
     const key = JSON.stringify([skill.repo, skill.ref]);
@@ -113,7 +146,7 @@ async function main() {
   for (const batch of batches.values()) {
     const [{ repo, ref }] = batch;
     try {
-      await installBatch(batch, { repo, ref, scope, agents });
+      await installBatch(batch, { repo, ref, scope, agents, mode });
     } catch (error) {
       console.error(`${repo}: ${error.message}`);
       process.exitCode = 1;
@@ -121,7 +154,7 @@ async function main() {
   }
 }
 
-async function installBatch(batch, { repo, ref, scope, agents }) {
+async function installBatch(batch, { repo, ref, scope, agents, mode }) {
   const commonPath = batch[0].path.split('/');
   for (const { path } of batch.slice(1)) {
     const parts = path.split('/');
@@ -146,6 +179,7 @@ async function installBatch(batch, { repo, ref, scope, agents }) {
       duplicates: 'error',
       scope,
       agents,
+      mode,
       onWarning: warning => console.error(`${repo}: ${warning.message}`),
     });
     for (const name of new Set(result.installed.map(target => target.skill))) {

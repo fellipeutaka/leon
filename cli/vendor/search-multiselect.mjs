@@ -23,6 +23,11 @@ const S_BAR_H = pc.dim('─');
 
 export const cancelSymbol = Symbol('cancel');
 
+export async function select(message, items) {
+  const result = await searchMultiselect({ message, items, searchable: false, single: true });
+  return result === cancelSymbol ? result : result[0];
+}
+
 /**
  * Approximate terminal display width (cells) for a string with no ANSI sequences.
  * Matches common East Asian / emoji double-width behavior used by modern terminals.
@@ -261,6 +266,7 @@ export async function searchMultiselect(options) {
     showSelectedSummary = true,
     selectGroups = false,
     selectAll = false,
+    single = false,
   } = options;
 
   return new Promise((resolve) => {
@@ -425,7 +431,7 @@ export async function searchMultiselect(options) {
           if (!searchable) {
             footerLines.push(`${S_BAR}`);
             footerLines.push(
-              `${S_BAR}  ${pc.dim('↑↓ move, ←→ collapse/expand, space select, enter confirm')}`,
+              `${S_BAR}  ${pc.dim(single ? '↑↓ move, enter confirm' : '↑↓ move, ←→ collapse/expand, space select, enter confirm')}`,
             );
           }
           footerLines.push(`${pc.dim('└')}`);
@@ -478,7 +484,7 @@ export async function searchMultiselect(options) {
             }
 
             const item = entry.item;
-            const isSelected = selected.has(item.value);
+            const isSelected = single ? isCursor : selected.has(item.value);
             const radio = isSelected ? S_RADIO_ACTIVE : S_RADIO_INACTIVE;
             const label = isCursor ? pc.underline(item.label) : item.label;
             const hint = item.hint ? pc.dim(` (${item.hint})`) : '';
@@ -639,6 +645,7 @@ export async function searchMultiselect(options) {
       const entry = entries[cursor - cursorOffset];
 
       if (key.name === 'return') {
+        if (single) selected.add(entry.item.value);
         submit();
         return;
       }
@@ -659,6 +666,8 @@ export async function searchMultiselect(options) {
         render();
         return;
       }
+
+      if (single) return;
 
       if (selectGroups && key.name === 'right') {
         if (entry?.type === 'group' && entry.collapsed) {
