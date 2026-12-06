@@ -1,0 +1,564 @@
+[
+  {
+    "name": "better-auth",
+    "group": "Backend & Systems",
+    "description": "Better Auth — framework-agnostic TypeScript authentication & authorization library. Covers setup, email/password, social OAuth (40+ providers), passkeys, magic links, 2FA, organizations, sessions, plugins, admin, hooks, and security hardening. Use when implementing auth with Better Auth: configuring auth instances, adding providers, setting up database adapters (Prisma, Drizzle, PostgreSQL, MySQL, SQLite, MongoDB), integrating with frameworks (Next.js, Nuxt, SvelteKit, Astro, Hono, Express, Elysia, Fastify, Expo), managing sessions, or extending with plugins.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/better-auth"
+  },
+  {
+    "name": "drizzle-orm",
+    "group": "Backend & Systems",
+    "description": "Drizzle ORM — type-safe, lightweight TypeScript ORM for SQL databases. Schema declaration, CRUD queries, joins, relations, migrations with Drizzle Kit, and database seeding. Use when defining database schemas, writing queries (select/insert/update/delete), setting up migrations, configuring drizzle.config.ts, establishing database connections, validating data with drizzle-zod/valibot, or working with PostgreSQL, MySQL, SQLite, Turso, Bun SQL, Neon, Supabase, PGlite, Expo SQLite, Cloudflare D1, PlanetScale, SingleStore, MSSQL, CockroachDB.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/drizzle-orm"
+  },
+  {
+    "name": "elysiajs",
+    "group": "Backend & Systems",
+    "description": "Create backend with ElysiaJS, a type-safe, high-performance framework.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/elysia"
+  },
+  {
+    "name": "fastify-best-practices",
+    "group": "Backend & Systems",
+    "description": "Guides development of Fastify Node.js backend servers and REST APIs using TypeScript or JavaScript. Use when building, configuring, or debugging a Fastify application — including defining routes, implementing plugins, setting up JSON Schema validation, handling errors, optimising performance, managing authentication, configuring CORS and security headers, integrating databases, working with WebSockets, and deploying to production. Covers the full Fastify request lifecycle (hooks, serialization, logging with Pino) and TypeScript integration via strip types. Trigger terms: Fastify, Node.js server, REST API, API routes, backend framework, fastify.config, server.ts, app.ts.",
+    "repo": "mcollina/skills",
+    "path": "skills/fastify",
+    "ref": "main"
+  },
+  {
+    "name": "hono",
+    "group": "Backend & Systems",
+    "description": "Use when building Hono web applications or when the user asks about Hono APIs, routing, middleware, JSX, validation, testing, or streaming. TRIGGER when code imports from 'hono' or 'hono/*', or user mentions Hono. Use `npx hono request` to test endpoints.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/hono"
+  },
+  {
+    "name": "nestjs",
+    "group": "Backend & Systems",
+    "description": "NestJS best practices for building production-ready REST APIs, GraphQL APIs, and microservices with TypeScript. Use when writing, reviewing, or refactoring NestJS code: controllers, modules, providers, dependency injection, guards, interceptors, pipes, exception filters, middlewares, custom decorators, DTOs, validation, authentication, authorization, JWT, configuration, testing, database (TypeORM/Prisma), caching, queues (BullMQ), OpenAPI/Swagger, WebSockets, GraphQL (resolvers, mutations, subscriptions, ObjectType, InputType, ArgsType, code-first, schema-first, PubSub), Helmet, CORS, CSRF, lifecycle hooks, graceful shutdown, and feature module architecture. Also use when working with @nestjs/jwt, @nestjs/throttler, @nestjs/terminus, @nestjs/config, @nestjs/swagger, @nestjs/typeorm, @nestjs/mongoose, @nestjs/graphql, @nestjs/apollo, @apollo/server, bullmq, class-validator, graphql, or graphql-ws.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/nestjs"
+  },
+  {
+    "name": "password-storage",
+    "group": "Backend & Systems",
+    "description": "Store and verify user passwords so a leaked database resists offline cracking. Use when implementing signup or login with passwords, choosing or tuning a password hash (Argon2id, scrypt, bcrypt, PBKDF2), adding a pepper, or migrating legacy MD5/SHA hashes.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/password-storage"
+  },
+  {
+    "name": "prisma",
+    "group": "Backend & Systems",
+    "description": "Prisma ORM — type-safe database toolkit for TypeScript/Node.js. Schema-first approach with Prisma Schema Language, auto-generated type-safe client, migrations via Prisma Migrate. Use when defining database models in schema.prisma, writing CRUD queries with Prisma Client, setting up relations (1-1, 1-n, m-n), running migrations (prisma migrate dev/deploy), configuring prisma.config.ts, using raw SQL/TypedSQL, creating client extensions, or working with PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, CockroachDB.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/prisma"
+  },
+  {
+    "name": "rust-expert",
+    "group": "Backend & Systems",
+    "description": "Senior Rust engineer specialized in building memory-safe, high-performance systems and backend applications. Use this skill when writing core Rust logic, designing trait hierarchies, working with the borrow checker (lifetimes, ownership), implementing async/await with Tokio, optimizing performance, or applying modern Rust idioms and best practices.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/rust"
+  },
+  {
+    "name": "docker",
+    "group": "DevOps",
+    "description": "Docker containerization expert: Dockerfile optimization, multi-stage builds, security hardening, Docker Compose orchestration, and production deployment. Use for Dockerfile creation/review, image size issues, container security, networking, and orchestration.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/docker"
+  },
+  {
+    "name": "nginx",
+    "group": "DevOps",
+    "description": "Nginx web server and reverse proxy expert: configuration, reverse proxying, load balancing, SSL/TLS termination, rate limiting, caching, gzip compression, WebSocket proxying, and security hardening. Use for nginx.conf creation/review, performance tuning, HTTPS setup, upstream configuration, and troubleshooting.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/nginx"
+  },
+  {
+    "name": "ask-matt",
+    "group": "Engineering Workflows",
+    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/ask-matt"
+  },
+  {
+    "name": "implement",
+    "group": "Engineering Workflows",
+    "description": "Implement a piece of work based on a spec or set of tickets.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/implement"
+  },
+  {
+    "name": "implement-spec",
+    "group": "Engineering Workflows",
+    "description": "Implement an entire spec and its tickets on an integration branch, then deliver a verified pull request ready for review.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/implement-spec"
+  },
+  {
+    "name": "setup-matt-pocock-skills",
+    "group": "Engineering Workflows",
+    "description": "Configure the repo's issue tracker, ownership, optional GitHub Project, final PR policy, triage vocabulary, and domain docs.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/setup-matt-pocock-skills"
+  },
+  {
+    "name": "to-spec",
+    "group": "Engineering Workflows",
+    "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/to-spec"
+  },
+  {
+    "name": "to-tickets",
+    "group": "Engineering Workflows",
+    "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker — edges as text in one file per ticket locally, or native blocking links on a real tracker.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/to-tickets"
+  },
+  {
+    "name": "ai-sdk",
+    "group": "Frontend",
+    "description": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents, chatbots, RAG systems, or text generation features, (3) Have questions about AI providers (OpenAI, Anthropic, Google, etc.), streaming, tool calling, structured output, or embeddings, (4) Use React hooks like useChat or useCompletion. Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"add AI to my app\", \"build an agent\", \"tool calling\", \"structured output\", \"useChat\".",
+    "repo": "vercel/ai",
+    "path": "skills/ai-sdk"
+  },
+  {
+    "name": "baseline-ui",
+    "group": "Frontend",
+    "description": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
+    "repo": "ibelick/ui-skills",
+    "path": "skills/baseline-ui",
+    "ref": "main"
+  },
+  {
+    "name": "canvas-design",
+    "group": "Frontend",
+    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/canvas-design"
+  },
+  {
+    "name": "denji",
+    "group": "Frontend",
+    "description": "Manage SVG icons as framework components using Denji CLI. Use when the user needs to add, remove, list, export, import, or manage SVG icons in React, Preact, Solid, Qwik, Vue, or Svelte projects. Triggers include requests to \"add an icon\", \"set up icons\", \"manage SVG icons\", \"remove an icon\", \"list icons\", \"export icons\", \"import icons\", \"dry-run icon add\", or any task involving Iconify icons as framework components.",
+    "repo": "fellipeutaka/denji",
+    "path": "skills/denji",
+    "ref": "main"
+  },
+  {
+    "name": "design-lab",
+    "group": "Frontend",
+    "description": "Conduct design interviews, generate five distinct UI variations in a temporary design lab, collect feedback, and produce implementation plans. Use when the user wants to explore UI design options, redesign existing components, or create new UI with multiple approaches to compare.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/design-lab"
+  },
+  {
+    "name": "figma-raw-geometry",
+    "group": "Frontend",
+    "description": "Raw Figma node geometry for Figma-to-code work. Use when exact local bounds, page-space bounds, transforms, rotation, visibility, or effective layer opacity are required; when reconstructing Smart Animate across component variants; or when Figma MCP output is unavailable, incomplete, or too large.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/figma-raw-geometry"
+  },
+  {
+    "name": "fixing-accessibility",
+    "group": "Frontend",
+    "description": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance.",
+    "repo": "ibelick/ui-skills",
+    "path": "skills/fixing-accessibility",
+    "ref": "main"
+  },
+  {
+    "name": "fixing-metadata",
+    "group": "Frontend",
+    "description": "Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding SEO metadata, fixing social share previews, reviewing Open Graph tags, setting up canonical URLs, or shipping new pages that need correct meta tags.",
+    "repo": "ibelick/ui-skills",
+    "path": "skills/fixing-metadata",
+    "ref": "main"
+  },
+  {
+    "name": "fixing-motion-performance",
+    "group": "Frontend",
+    "description": "Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation performance.",
+    "repo": "ibelick/ui-skills",
+    "path": "skills/fixing-motion-performance",
+    "ref": "main"
+  },
+  {
+    "name": "frontend-design",
+    "group": "Frontend",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+    "repo": "anthropics/skills",
+    "path": "skills/frontend-design"
+  },
+  {
+    "name": "interaction-design",
+    "group": "Frontend",
+    "description": "Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, implementing loading states, or creating delightful user experiences.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/interaction-design"
+  },
+  {
+    "name": "interface-design",
+    "group": "Frontend",
+    "description": "Craft-first interface design for dashboards, admin panels, SaaS apps, tools, settings pages, data interfaces, and interactive products. Use when designing, building, reviewing, auditing, or refining product UI where visual craft, layout hierarchy, tokens, states, visual direction, or design-system consistency matter. Not for marketing pages, landing pages, campaigns, or brand-only work.",
+    "repo": "Dammyjay93/interface-design",
+    "path": ".claude/skills/interface-design",
+    "ref": "main"
+  },
+  {
+    "name": "kanpeki",
+    "group": "Frontend",
+    "description": "Use Kanpeki component library in React projects. Activate when user wants to add, use, customize, or compose accessible UI components from Kanpeki (@kanpeki/*). Triggers: shadcn CLI, copy-paste components, Field.Root, composeRenderProps, ~/components/ui/*, React Aria Components + Tailwind CSS 4.1 + CVA. Covers installation, component patterns, forms (React Hook Form, TanStack Form), theming, and dark mode.",
+    "repo": "fellipeutaka/kanpeki",
+    "path": "skills/kanpeki",
+    "ref": "main"
+  },
+  {
+    "name": "motion",
+    "group": "Frontend",
+    "description": "Build React animations with Motion (Framer Motion) - gestures (drag, hover, tap), scroll effects, spring physics, layout animations, SVG. Bundle: 2.3 KB (mini) to 34 KB (full). Use when: drag-and-drop, scroll animations, modals, carousels, parallax. Troubleshoot: AnimatePresence exit, list performance, Tailwind conflicts, Next.js \"use client\".",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/motion"
+  },
+  {
+    "name": "nuqs",
+    "group": "Frontend",
+    "description": "Implement, review, debug, or test type-safe URL query state with nuqs 2.x. Use when selecting a NuqsAdapter, choosing parsers and useQueryState/useQueryStates, defining URL update semantics, sharing state with server loaders or caches, serializing links, or testing query state in Next.js, React, Remix, React Router, or TanStack Router.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/nuqs"
+  },
+  {
+    "name": "paraglide-js",
+    "group": "Frontend",
+    "description": "Implement internationalization (i18n) with Paraglide JS — a compiler-based i18n library that compiles translation files into tree-shakable JavaScript functions. Use when working with Paraglide JS, @inlang/paraglide-js, or any i18n task involving compiled message functions, locale strategies, i18n routing, or multilingual rendering. Covers setup, message compilation, locale detection strategies, URL-based i18n routing, SSR/SSG middleware, variants (pluralization/gendering), formatting, markup, and integration with any framework (React, Vue, Svelte, Solid, Next.js, SvelteKit, Astro, etc.).",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/paraglide-js"
+  },
+  {
+    "name": "react-best-practices",
+    "group": "Frontend",
+    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/react-best-practices",
+    "ref": "main"
+  },
+  {
+    "name": "react-hook-form-zod",
+    "group": "Frontend",
+    "description": "Build type-safe validated forms using React Hook Form v7 and Zod v4. Single schema works on client and server with full TypeScript inference via z.infer. Use when building forms, multi-step wizards, or fixing uncontrolled warnings, resolver errors, useFieldArray issues, performance problems with large forms.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/react-hook-form-zod"
+  },
+  {
+    "name": "react-native-skills",
+    "group": "Frontend",
+    "description": "React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing animations, or working with native modules. Triggers on tasks involving React Native, Expo, mobile performance, or native platform APIs.",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/react-native-skills",
+    "ref": "main"
+  },
+  {
+    "name": "shadcn",
+    "group": "Frontend",
+    "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", or \"switch to --preset\".",
+    "repo": "shadcn-ui/ui",
+    "path": "skills/shadcn",
+    "ref": "main"
+  },
+  {
+    "name": "shadcn-dream",
+    "group": "Frontend",
+    "description": "shadcn/ui in shadcn-dream style. Migrates a default shadcn project (setup and components) to shadcn-dream, and rewrites every file the shadcn CLI adds or updates into dream shape (cva beta and cn from lib/cva, exported Props interfaces, export at declaration). Also adds, searches, fixes, styles, and composes shadcn components, presets, registries, and DESIGN.md design systems. Use in any project with a components.json.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/shadcn-dream"
+  },
+  {
+    "name": "tanstack-ai",
+    "group": "Frontend",
+    "description": "Build AI-powered chat applications with TanStack AI and React. Use when working with @tanstack/ai, @tanstack/ai-react, @tanstack/ai-client, or any TanStack AI packages. Covers useChat hook, streaming, tools (server/client/hybrid), tool approval, structured outputs, multimodal content, adapters (OpenAI, Anthropic, Gemini, Ollama, Grok), agentic cycles, devtools, and type safety patterns. Triggers on AI chat UI, function calling, LLM integration, or streaming response tasks using TanStack AI.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-ai"
+  },
+  {
+    "name": "tanstack-db",
+    "group": "Frontend",
+    "description": "Comprehensive React-focused guide for TanStack DB and community integrations (Dexie.js, PGLite). Use when writing or debugging code that uses @tanstack/react-db for live queries, optimistic mutations, or local-first synchronization.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-db"
+  },
+  {
+    "name": "tanstack-form",
+    "group": "Frontend",
+    "description": "TanStack Form best practices for type-safe form management, validation, field composition, and submission handling in React. Use when building forms with complex validation, integrating schema libraries (Zod/Valibot/ArkType), composing reusable form components, managing array/dynamic fields, or integrating with meta-frameworks (TanStack Start, Next.js, Remix).",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-form"
+  },
+  {
+    "name": "tanstack-pacer",
+    "group": "Frontend",
+    "description": "TanStack Pacer best practices for execution control in React — debouncing, throttling, rate limiting, queuing, and batching. Use when implementing search inputs, scroll handlers, API rate limits, task queues, bulk operations, or any scenario requiring controlled execution timing with reactive state.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-pacer"
+  },
+  {
+    "name": "tanstack-query",
+    "group": "Frontend",
+    "description": "TanStack Query (React Query) v5 best practices for data fetching, caching, mutations, and server state management. Use when building data-driven React applications, setting up query configurations, implementing mutations/optimistic updates, configuring caching strategies, integrating with SSR, or fixing v4→v5 migration errors.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-query"
+  },
+  {
+    "name": "tanstack-react-store",
+    "group": "Frontend",
+    "description": "Implement global state management in React apps using TanStack Store (@tanstack/react-store). Use when creating stores, derived state, subscriptions, batched updates, or integrating TanStack Store with React components via the useStore hook. Covers createStore, useStore, shallow comparison, batch, derived stores, atoms, and async atoms.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-react-store"
+  },
+  {
+    "name": "tanstack-router",
+    "group": "Frontend",
+    "description": "TanStack Router best practices for type-safe routing, file-based routing, data loading, search params, and navigation in React. Use when building React SPAs with complex routing, implementing type-safe search params, setting up route loaders, integrating with TanStack Query, or configuring code splitting and preloading.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-router"
+  },
+  {
+    "name": "tanstack-table",
+    "group": "Frontend",
+    "description": "TanStack Table best practices for building headless, type-safe data tables in React with sorting, filtering, pagination, row selection, and column management. Use when building data grids, implementing client-side or server-side table features, defining column structures, managing table state, or optimizing table rendering performance.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-table"
+  },
+  {
+    "name": "tanstack-virtual",
+    "group": "Frontend",
+    "description": "TanStack Virtual headless virtualization for React. Use when rendering large lists (100+ items), implementing virtual scroll, building infinite scroll feeds, virtualizing grids or tables, using window-level scrolling, or implementing masonry/lane layouts with @tanstack/react-virtual. Triggers on: useVirtualizer, useWindowVirtualizer, virtual list, virtual scroll, list virtualization.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-virtual"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "group": "Frontend",
+    "description": "UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines, and 25 chart types across 10 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, and HTML/CSS). Actions: plan, build, create, design, implement, review, fix, improve, optimize, enhance, refactor, and check UI/UX code. Projects: website, landing page, dashboard, admin panel, e-commerce, SaaS, portfolio, blog, and mobile app. Elements: button, modal, navbar, sidebar, card, table, form, and chart. Styles: glassmorphism, claymorphism, minimalism, brutalism, neumorphism, bento grid, dark mode, responsive, skeuomorphism, and flat design. Topics: color systems, accessibility, animation, layout, typography, font pairing, spacing, interaction states, shadow, and gradient. Integrations: shadcn/ui MCP for component search and examples.",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "path": ".claude/skills/ui-ux-pro-max"
+  },
+  {
+    "name": "vercel-composition-patterns",
+    "group": "Frontend",
+    "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/composition-patterns",
+    "ref": "main"
+  },
+  {
+    "name": "web-design-guidelines",
+    "group": "Frontend",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/web-design-guidelines",
+    "ref": "main"
+  },
+  {
+    "name": "zustand",
+    "group": "Frontend",
+    "description": "Implement global state management for React/TypeScript applications. Use when creating, modifying, or debugging Zustand stores, implementing state management patterns (slices, persist, devtools, immer), setting up Zustand with Next.js/SSR, writing tests for Zustand stores, or working with TypeScript typing for Zustand (curried create, StateCreator, middleware mutators).",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/zustand"
+  },
+  {
+    "name": "next-best-practices",
+    "group": "Full-Stack Frameworks",
+    "description": "Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/next-best-practices"
+  },
+  {
+    "name": "next-cache-components-adoption",
+    "group": "Full-Stack Frameworks",
+    "description": "Turn on Cache Components in a Next.js app and resolve the blocking routes it surfaces. Use when the user wants to enable, adopt, or migrate to Cache Components, flip the `cacheComponents` flag, work through a flood of blocking-prerender / instant validation errors, run the `cache-components-instant-false` codemod, or decide between opting routes out with `export const instant = false` and fixing them in place.",
+    "repo": "vercel/next.js",
+    "path": "skills/next-cache-components-adoption",
+    "ref": "canary"
+  },
+  {
+    "name": "next-cache-components-optimizer",
+    "group": "Full-Stack Frameworks",
+    "description": "Optimize a Next.js app that has `cacheComponents: true` — either the static shell on first paint, or the in-app navigation between routes. Picks the matching diagnostic loop and runs it.",
+    "repo": "vercel/next.js",
+    "path": "skills/next-cache-components-optimizer",
+    "ref": "canary"
+  },
+  {
+    "name": "next-upgrade",
+    "group": "Full-Stack Frameworks",
+    "description": "Upgrade Next.js to the latest version following official migration guides and codemods",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/next-upgrade"
+  },
+  {
+    "name": "tanstack-start",
+    "group": "Full-Stack Frameworks",
+    "description": "TanStack Start full-stack React framework best practices for server functions, middleware, SSR/streaming, SEO, authentication, and deployment. Use when building full-stack React apps with TanStack Start, implementing server functions, configuring SSR/streaming, managing SEO and head tags, setting up authentication patterns, or deploying to Vercel/Cloudflare/Node.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tanstack-start"
+  },
+  {
+    "name": "swiftui-ui-patterns",
+    "group": "Mobile",
+    "description": "Best practices and example-driven guidance for building SwiftUI views and components, including navigation hierarchies, custom view modifiers, and responsive layouts with stacks and grids. Use when creating or refactoring SwiftUI UI, designing tab architecture with TabView, composing screens with VStack/HStack, managing @State or @Binding, building declarative iOS interfaces, or needing component-specific patterns and examples.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/swiftui-ui-patterns"
+  },
+  {
+    "name": "clean-code",
+    "group": "Software Design",
+    "description": "Write clean, readable, and maintainable code following principles from Robert C. Martin's \"Clean Code\" and Object Calisthenics. Use when writing, reviewing, or refactoring code to improve naming, function design, formatting, error handling, and class structure. Includes code smell detection and refactoring guidance.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/clean-code"
+  },
+  {
+    "name": "design-patterns",
+    "group": "Software Design",
+    "description": "Apply Gang of Four design patterns to solve architectural problems in TypeScript. Use when refactoring code architecture, implementing extensible systems, decoupling components, or following SOLID principles. Covers all 22 GoF patterns: Creational (Factory Method, Abstract Factory, Builder, Prototype, Singleton), Structural (Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy), and Behavioral (Chain of Responsibility, Command, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor).",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/design-patterns"
+  },
+  {
+    "name": "solid",
+    "group": "Software Design",
+    "description": "Apply SOLID principles to write flexible, maintainable, and testable code. Use when designing classes, interfaces, and module boundaries. Covers Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion with practical TypeScript examples and detection heuristics.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/solid"
+  },
+  {
+    "name": "system-design",
+    "group": "Software Design",
+    "description": "Design or evolve a system's architecture from requirements to a scaled, fault-tolerant design. Use when designing a backend or feature that must scale, choosing a database, removing a bottleneck, picking sync vs async communication, adding cache, queues, or real-time push, deciding monolith vs microservices, or practising a system design interview.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/system-design"
+  },
+  {
+    "name": "tdd",
+    "group": "Software Design",
+    "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/tdd",
+    "ref": "main"
+  },
+  {
+    "name": "agent-browser",
+    "group": "Tooling",
+    "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
+    "repo": "vercel-labs/agent-browser",
+    "path": "skills/agent-browser",
+    "ref": "main"
+  },
+  {
+    "name": "ai-repo-setup",
+    "group": "Tooling",
+    "description": "Set up and optimize repositories for AI coding agents. Creates minimal AGENTS.md, CLAUDE.md symlink, docs/REQUIREMENTS.md, docs/BUSINESS-RULES.md, feedback loops, and deterministic enforcement (Claude Code hooks, OpenCode plugins). Use when user wants to make a repo AI-friendly, set up AGENTS.md/CLAUDE.md, document requirements/business rules for AI, add pre-commit hooks for AI workflows, or optimize codebase structure for coding agents.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/ai-repo-setup"
+  },
+  {
+    "name": "bun",
+    "group": "Tooling",
+    "description": "Bun runtime, package manager, bundler, and test runner. Use when running scripts with bun, managing packages, serving HTTP with Bun.serve, querying databases with Bun.sql/bun:sqlite/Bun.redis, shell scripting with $, using S3/file I/O, writing tests with bun:test, bundling or compiling to executable, or using any Bun-specific API (spawn, glob, semver, FFI, workers, plugins, HTMLRewriter).",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/bun"
+  },
+  {
+    "name": "commit-work",
+    "group": "Tooling",
+    "description": "Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit messages (including Conventional Commits). Use when the user asks to commit, craft a commit message, stage changes, or split work into multiple commits.",
+    "repo": "softaworks/agent-toolkit",
+    "path": "skills/commit-work",
+    "ref": "main"
+  },
+  {
+    "name": "creating-a-changeset",
+    "group": "Tooling",
+    "description": "Create and validate Changeset files for user-facing changes in repositories that use Changesets. Use when a feature, bug fix, breaking change, performance improvement, or user-facing documentation change needs a release note and semver bump.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/creating-a-changeset"
+  },
+  {
+    "name": "docs-lookup",
+    "group": "Tooling",
+    "description": "Look up current docs for a library, framework, SDK, CLI, or cloud API before writing or fixing code that uses it. Use when code touches a library API or config option, a version migration, a library-specific bug, or the user asks how something works in a library.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/docs-lookup"
+  },
+  {
+    "name": "gh-stack",
+    "group": "Tooling",
+    "description": "Manage stacked branches and pull requests with the gh-stack GitHub CLI extension. Use when the user wants to create, push, rebase, sync, navigate, or view stacks of dependent PRs. Triggers on tasks involving stacked diffs, dependent pull requests, branch chains, or incremental code review workflows.",
+    "repo": "github/gh-stack",
+    "path": "skills/gh-stack",
+    "ref": "v0.1.0"
+  },
+  {
+    "name": "playwright",
+    "group": "Tooling",
+    "description": "Write, debug, and maintain Playwright end-to-end tests for web applications. Use when working with Playwright test files, configuring playwright.config.ts, writing browser automation, debugging flaky E2E tests, setting up authentication for tests, API mocking/interception, visual regression testing, accessibility testing, or CI/CD integration for browser tests. Triggers: Playwright, E2E test, end-to-end, browser test, @playwright/test, playwright.config, page object model, test fixture, visual snapshot, trace viewer.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/playwright"
+  },
+  {
+    "name": "pnpm",
+    "group": "Tooling",
+    "description": "Node.js package manager with strict dependency resolution. Use when running pnpm specific commands, configuring workspaces via pnpm-workspace.yaml, or managing dependencies with catalogs, patches, overrides, config dependencies, or the global virtual store.",
+    "repo": "antfu/skills",
+    "path": "skills/pnpm",
+    "ref": "main"
+  },
+  {
+    "name": "react-email",
+    "group": "Tooling",
+    "description": "Use when building HTML email templates with React components, adding a visual email editor to an application using the React Email visual editor, rendering emails to HTML, or sending emails with Resend. Covers welcome emails, password resets, notifications, order confirmations, newsletters, transactional emails, and the embeddable email editor component.",
+    "repo": "resend/react-email",
+    "path": "skills/react-email",
+    "ref": "main"
+  },
+  {
+    "name": "seo-audit",
+    "group": "Tooling",
+    "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO health check,\" \"my traffic dropped,\" \"lost rankings,\" \"not showing up in Google,\" \"site isn't ranking,\" \"Google update hit me,\" \"page speed,\" \"core web vitals,\" \"crawl errors,\" or \"indexing issues.\" Use this even if the user just says something vague like \"my SEO is bad\" or \"help with SEO\" — start with an audit. For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema. For AI search optimization, see ai-seo.",
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/seo-audit",
+    "ref": "main"
+  },
+  {
+    "name": "tauri",
+    "group": "Tooling",
+    "description": "Tauri v2 development: build cross-platform desktop/mobile apps with Rust backends and web frontends. Use when configuring tauri.conf.json, implementing Rust commands (#[tauri::command]), setting up IPC patterns (invoke, emit, channels), managing state, configuring permissions/capabilities, troubleshooting build issues, or deploying. Triggers on Tauri, src-tauri, tauri.conf.json, capabilities.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/tauri"
+  },
+  {
+    "name": "turborepo",
+    "group": "Tooling",
+    "description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines, dependsOn, caching, remote cache, the \"turbo\" CLI, --filter, --affected, CI optimization, environment variables, internal packages, monorepo structure/best practices, and boundaries. Use when user: configures tasks/workflows/pipelines, creates packages, sets up monorepo, shares code between apps, runs changed/affected packages, debugs cache, or has apps/packages directories.",
+    "repo": "vercel/turborepo",
+    "path": "skills/turborepo",
+    "ref": "main"
+  },
+  {
+    "name": "wcag-audit-patterns",
+    "group": "Validation & Type Safety",
+    "description": "Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/wcag-audit-patterns"
+  },
+  {
+    "name": "zod",
+    "group": "Validation & Type Safety",
+    "description": "Zod 4 — TypeScript-first schema validation with static type inference. Use when writing Zod schemas, validating data, defining types with Zod, parsing input, creating form validation schemas, defining API request/response schemas, working with z.object, z.string, z.number, z.enum, z.array, z.union, z.discriminatedUnion, z.file, z.jwt, z.email, z.uuid, z.url, z.codec, z.toJSONSchema, z.fromJSONSchema, z.int, z.stringbool, z.templateLiteral, z.record, z.partialRecord, or any other Zod API. Also use when migrating from Zod 3 to Zod 4, or when the user's package.json shows zod@^4. CRITICAL: Always use Zod 4 APIs. Never use deprecated Zod 3 patterns unless user explicitly requests Zod 3 compatibility.",
+    "repo": "fellipeutaka/leon",
+    "path": "skills/zod"
+  }
+]

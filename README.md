@@ -12,6 +12,8 @@ Run Leon from the project where you want to install skills. The picker uses the 
 npx github:fellipeutaka/leon add
 ```
 
+With Nub, run `nubx github:fellipeutaka/leon add`.
+
 Leon installs curated upstream skills directly from their source repositories. Original skills, local variants such as `shadcn-dream`, and preserved copies such as `next-upgrade` come from `fellipeutaka/leon`. The Vercel installer records those sources in the project's `skills-lock.json`. If you previously installed these skills from Leon, select them again in the wrapper to record their curated sources.
 
 ```bash
@@ -35,17 +37,17 @@ Its entries use each skill's frontmatter `name`, which can differ from the
 directory name. The native skills CLI groups Leon's published copies
 through `.claude-plugin/marketplace.json`, whose entries use directory paths.
 
-Keep the generated CLI manifest aligned with the website configuration:
+After `bun install`, generate and check the CLI catalogs:
 
 ```bash
 npm run catalog:generate
 npm run catalog:check
 ```
 
-Run generation after changing categories or skill names, and include the
-generated manifest in the commit. The checker rejects unknown skill names,
-duplicate assignments, and an outdated manifest. Automatic upstream sync may
-change frontmatter names; run the checker after syncing too.
+Run generation after changing categories, skill frontmatter, or source mappings.
+Include changes to `.claude-plugin/marketplace.json` and `cli/catalog.json` in
+the same commit. The checker rejects unknown skill names, duplicate assignments,
+and stale catalogs. Run the checker after syncing upstream skills too.
 
 To try the local interactive picker from a regular terminal:
 
@@ -59,7 +61,7 @@ automatically enable non-interactive installation; use a disposable working
 directory for installation tests. Remote installs use the published commit,
 so local configuration changes appear there only after publication.
 
-Run `bun install` and `npm run leon -- add --list` to preview the wrapper from a checkout. It takes upstream paths and refs from `upstream.json`, keeps the variants in `downstream.json` on Leon, and applies the overrides in `cli/catalog-sources.json` for moved sources and local copies. The package catalog is generated during `prepare`.
+Run `bun install` and `npm run leon -- add --list` to preview the wrapper from a checkout. It takes upstream paths and refs from `upstream.json`, keeps the variants in `downstream.json` on Leon, and applies the overrides in `cli/catalog-sources.json` for moved sources and local copies. The package ships with the generated catalog at `cli/catalog.json`.
 
 ## Skill maintenance
 
