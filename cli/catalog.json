@@ -489,7 +489,7 @@
   {
     "name": "docs-lookup",
     "group": "Tooling",
-    "description": "Look up current docs for a library, framework, SDK, CLI, or cloud API before writing or fixing code that uses it. Use when code touches a library API or config option, a version migration, a library-specific bug, or the user asks how something works in a library.",
+    "description": "Look up version-specific docs for libraries, frameworks, SDKs, CLIs and cloud APIs when using an API or config option, migrating versions, debugging or answering usage questions. Also use when asked to audit project-local dependency skills or migrate them to TanStack Intent.",
     "repo": "fellipeutaka/leon",
     "path": "skills/docs-lookup"
   },
