@@ -1,33 +1,13 @@
 {
   "name": "@fellipeutaka/leon",
   "version": "0.1.0",
-  "description": "Curated collection of Agent Skills for AI coding agents",
+  "private": true,
+  "description": "Original Agent Skills and maintained forks from Leon",
   "license": "MIT",
-  "bin": {
-    "leon": "cli/leon.mjs"
-  },
-  "files": [
-    "cli/leon.mjs",
-    "cli/vendor",
-    "cli/catalog.json"
-  ],
-  "engines": {
-    "node": ">=22.20.0"
-  },
   "scripts": {
-    "leon": "node cli/leon.mjs",
-    "sync": "bun run scripts/sync-upstream.ts",
-    "catalog:generate": "node scripts/skill-catalog.mjs && node scripts/skill-catalog.mjs --wrapper",
-    "catalog:check": "node scripts/skill-catalog.mjs --check && node scripts/skill-catalog.mjs --check-wrapper",
-    "catalog:test": "node --test scripts/skill-catalog.test.mjs",
-    "cli:test": "node --test scripts/leon.test.mjs"
-  },
-  "dependencies": {
-    "picocolors": "1.1.1",
-    "skills": "1.9.0"
-  },
-  "devDependencies": {
-    "@types/bun": "^1.3.9",
-    "yaml": "2.9.1"
+    "catalog:generate": "bun scripts/skill-catalog.mjs",
+    "catalog:check": "bun scripts/skill-catalog.mjs --check",
+    "catalog:test": "bun test scripts/skill-catalog.test.mjs",
+    "test": "bun run catalog:check && bun run catalog:test"
   }
 }

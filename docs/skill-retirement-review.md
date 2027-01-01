@@ -26,44 +26,47 @@ uma versão ou possuir `llms.txt` upstream não basta para depreciar uma skill.
 5. Para uma aposentadoria confirmada, registrar razão, fonte oficial, cobertura,
    limites de versão e revisão histórica em `skills/deprecated/README.md`.
    Remover os arquivos ativos, referências do README, categorias e registros de
-   sync aplicáveis; regenerar e validar o catálogo do CLI.
+   proveniência aplicáveis; regenerar e validar o catálogo do CLI.
 
 Um `llms.txt` com caminho `latest` não acompanha necessariamente a versão instalada.
 Intent acompanha a versão do pacote somente quando aquele release distribui
 skills. Orientações autorais como shadcn-dream são preservadas em ambos os casos.
 
-## Resultado
+## Resultado histórico de novembro de 2026
 
-A retirada anterior de 38 skills foi revista: **37 mantidas e 1 aposentada**.
-As demais skills do catálogo permanecem ativas. A tabela abaixo registra a
-evidência para as 37 que seriam removidas; os caminhos apontam para conteúdo
-preservado, não apenas para descrições do catálogo.
+Esta revisão avaliou a utilidade das instruções. A [migração por autoria](catalog-migration.md)
+posterior retirou as cópias de terceiros. Os links dessas cópias apontam para a
+última revisão do catálogo anterior.
+
+A revisão das 38 candidatas resultou em **37 mantidas e 1 aposentada**.
+As demais skills permaneceram ativas na época. A tabela registra a evidência
+para manter cada uma das 37.
 
 | Skill mantida | Evidência e motivo |
 | --- | --- |
-| [ai-sdk](../skills/ai-sdk/SKILL.md) | Instruções para consultar documentação e código da versão instalada; seleção de modelos e composição de agentes. |
-| [better-auth](../skills/better-auth/SKILL.md) | Tabela DO/DON’T, regras de sessão, cookies e configuração de modelos. |
-| [composition-patterns](../skills/composition-patterns/SKILL.md) | Regras de composição, eliminação de boolean props e organização do estado. |
+| [ai-sdk](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/ai-sdk/SKILL.md) | Instruções para consultar documentação e código da versão instalada; seleção de modelos e composição de agentes. |
+| [better-auth](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/better-auth/SKILL.md) | Tabela DO/DON’T, regras de sessão, cookies e configuração de modelos. |
+| [composition-patterns](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/composition-patterns/SKILL.md) | Regras de composição, eliminação de boolean props e organização do estado. |
 | [drizzle-orm](../skills/drizzle-orm/references/migrations.md) | Boas práticas de migrations: snapshots, mudanças incrementais e restrição de push em produção. |
-| [elysia](../skills/elysia/SKILL.md) | Preferência pela biblioteca Standard Schema já adotada e seção Best Practice. |
-| [fastify](../skills/fastify/SKILL.md) | Princípios de encapsulamento, plugins, schemas e dependências mínimas. |
-| [hono](../skills/hono/SKILL.md) | Best Practices: organização por feature, inferência de tipos, validação e testes. |
+| [elysia](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/elysia/SKILL.md) | Preferência pela biblioteca Standard Schema já adotada e seção Best Practice. |
+| [fastify](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/fastify/SKILL.md) | Princípios de encapsulamento, plugins, schemas e dependências mínimas. |
+| [hono](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/hono/SKILL.md) | Best Practices: organização por feature, inferência de tipos, validação e testes. |
 | [kanpeki](../skills/kanpeki/SKILL.md) | Regras de composeRenderProps, arquitetura de componentes e Common Pitfalls. |
-| [motion](../skills/motion/SKILL.md) | Quando usar ou evitar Motion, regras de AnimatePresence e receitas de performance. |
+| [motion](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/motion/SKILL.md) | Quando usar ou evitar Motion, regras de AnimatePresence e receitas de performance. |
 | [nestjs](../skills/nestjs/SKILL.md) | Critical Rules, Always Do/Never Do e regras de arquitetura e DI. |
-| [next-best-practices](../skills/next-best-practices/SKILL.md) | RSC boundaries, waterfalls, imagens e escolhas de runtime. |
-| [next-cache-components-adoption](../skills/next-cache-components-adoption/SKILL.md) | Procedimento de migração com pré-condições e verificação em runtime. |
-| [next-cache-components-optimizer](../skills/next-cache-components-optimizer/SKILL.md) | Loops de diagnóstico, refatoração e exigência de melhoria visível. |
-| [next-upgrade](../skills/next-upgrade/SKILL.md) | Workflow de upgrade incremental, codemods primeiro e validação final. |
+| [next-best-practices](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/next-best-practices/SKILL.md) | RSC boundaries, waterfalls, imagens e escolhas de runtime. |
+| [next-cache-components-adoption](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/next-cache-components-adoption/SKILL.md) | Procedimento de migração com pré-condições e verificação em runtime. |
+| [next-cache-components-optimizer](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/next-cache-components-optimizer/SKILL.md) | Loops de diagnóstico, refatoração e exigência de melhoria visível. |
+| [next-upgrade](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/next-upgrade/SKILL.md) | Workflow de upgrade incremental, codemods primeiro e validação final. |
 | [nuqs](../skills/nuqs/SKILL.md) | Modelagem do contrato da URL, seleção de parsers e verificação das fronteiras. |
 | [paraglide-js](../skills/paraglide-js/SKILL.md) | Regras de integração e isolamento de locale em SSR. |
-| [playwright](../skills/playwright/SKILL.md) | Core Workflow, MUST DO/MUST NOT e Common Gotchas. |
+| [playwright](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/playwright/SKILL.md) | Core Workflow, MUST DO/MUST NOT e Common Gotchas. |
 | [prisma](../skills/prisma/references/advanced-patterns.md) | Best Practices, instância única de PrismaClient e prevenção de esgotamento de conexões. |
-| [react-best-practices](../skills/react-best-practices/SKILL.md) | Regras priorizadas de performance, waterfalls, bundle e renderização. |
-| [react-email](../skills/react-email/SKILL.md) | Behavioral Guidelines, restrições de clientes de email e padrões de componentes. |
+| [react-best-practices](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/react-best-practices/SKILL.md) | Regras priorizadas de performance, waterfalls, bundle e renderização. |
+| [react-email](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/react-email/SKILL.md) | Behavioral Guidelines, restrições de clientes de email e padrões de componentes. |
 | [react-hook-form-zod](../skills/react-hook-form-zod/SKILL.md) | Validação no servidor, colocação de erros, performance e prevenção de falhas comuns. |
-| [react-native-skills](../skills/react-native-skills/SKILL.md) | Regras priorizadas para listas, animação, navegação e estado. |
-| [shadcn](../skills/shadcn/SKILL.md) | Princípios de composição, cores semânticas e regras de estrutura, estilo e formulários. |
+| [react-native-skills](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/react-native-skills/SKILL.md) | Regras priorizadas para listas, animação, navegação e estado. |
+| [shadcn](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/shadcn/SKILL.md) | Princípios de composição, cores semânticas e regras de estrutura, estilo e formulários. |
 | [shadcn-dream](../skills/shadcn-dream/SKILL.md) | Skill autoral: adapta shadcn ao estilo pessoal, com regras próprias de cva, Props e exports. |
 | [tanstack-ai](../skills/tanstack-ai/references/tools.md) | Best Practices para ferramentas: responsabilidade única, erros, aprovação e inferência. |
 | [tanstack-db](../skills/tanstack-db/SKILL.md) | Core Guidelines sobre schemas, mutations e atualização de estado. |
@@ -97,7 +100,7 @@ A migração e a revisão histórica estão no [registro de aposentadoria](../sk
 
 ### Linguagens, ferramentas e workflows
 
-Rust, SwiftUI, Docker, Nginx e os workflows de engenharia continuam ativos.
+Rust, SwiftUI, Docker, Nginx e os workflows de engenharia continuaram ativos naquela revisão.
 As ferramentas também não foram depreciadas por serem distribuídas via npm:
 Bun tem orientações de segurança de shell e escolha de FFI para produção; pnpm
 e Turborepo contêm best practices; Denji organiza workflows de ícones;

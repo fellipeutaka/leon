@@ -4,29 +4,14 @@
   "groupings": [
     {
       "title": "Frontend",
-      "description": "Skills for building, reviewing, and optimizing frontend interfaces.",
+      "description": "React interfaces, forms, state management, design systems and Figma geometry.",
       "skills": [
-        "ai-sdk",
-        "baseline-ui",
-        "canvas-design",
-        "vercel-composition-patterns",
         "denji",
-        "design-lab",
-        "fixing-accessibility",
-        "fixing-metadata",
-        "fixing-motion-performance",
-        "frontend-design",
         "figma-raw-geometry",
-        "interface-design",
-        "interaction-design",
         "kanpeki",
-        "motion",
         "nuqs",
         "paraglide-js",
-        "react-best-practices",
         "react-hook-form-zod",
-        "react-native-skills",
-        "shadcn",
         "shadcn-dream",
         "tanstack-ai",
         "tanstack-db",
@@ -37,8 +22,6 @@
         "tanstack-virtual",
         "tanstack-pacer",
         "tanstack-table",
-        "ui-ux-pro-max",
-        "web-design-guidelines",
         "zustand"
       ]
     },
@@ -48,10 +31,6 @@
       "skills": [
         "drizzle-orm",
         "nestjs",
-        "better-auth",
-        "elysiajs",
-        "fastify-best-practices",
-        "hono",
         "password-storage",
         "prisma",
         "rust-expert"
@@ -59,24 +38,19 @@
     },
     {
       "title": "Full-Stack Frameworks",
-      "description": "Skills for full-stack React frameworks and Next.js applications.",
+      "description": "Full-stack React applications with TanStack Start.",
       "skills": [
-        "next-best-practices",
-        "next-cache-components-optimizer",
-        "next-cache-components-adoption",
-        "next-upgrade",
         "tanstack-start"
       ]
     },
     {
       "title": "Software Design",
-      "description": "Principles and patterns for maintainable, well-tested software.",
+      "description": "Software design principles, patterns and architecture.",
       "skills": [
         "clean-code",
         "design-patterns",
         "solid",
-        "system-design",
-        "tdd"
+        "system-design"
       ]
     },
     {
@@ -88,17 +62,9 @@
       ]
     },
     {
-      "title": "Mobile",
-      "description": "Skills for building accessible, responsive mobile interfaces.",
-      "skills": [
-        "swiftui-ui-patterns"
-      ]
-    },
-    {
       "title": "Validation & Type Safety",
-      "description": "Skills for accessibility auditing and type-safe validation.",
+      "description": "TypeScript schema validation with Zod.",
       "skills": [
-        "wcag-audit-patterns",
         "zod"
       ]
     },
@@ -116,21 +82,13 @@
     },
     {
       "title": "Tooling",
-      "description": "Skills for agent tooling, testing, package management, and project automation.",
+      "description": "Repository setup, documentation, releases and development tools.",
       "skills": [
-        "agent-browser",
         "ai-repo-setup",
-        "commit-work",
         "creating-a-changeset",
         "docs-lookup",
-        "gh-stack",
-        "playwright",
-        "react-email",
         "bun",
-        "pnpm",
-        "seo-audit",
-        "tauri",
-        "turborepo"
+        "tauri"
       ]
     }
   ]

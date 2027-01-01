@@ -8,6 +8,12 @@ Implement the work described by the user in the spec or tickets.
 
 Read `docs/agents/issue-tracker.md` before starting or resuming tracked work. Follow its assignment, Project mapping, pause/release procedure, and final PR policy. The orchestrator owns tracker updates; implementation subagents return evidence. If tracker configuration is absent, tell the user to run `/setup-matt-pocock-skills`.
 
+Before starting work, check that the implementer and reviewer can access
+`tdd` and `code-review` from `mattpocock/skills`. For interface design, `tdd`
+also consults `codebase-design`. If a required skill is missing, report the
+gap and the installation command for the same agent and scope:
+`npx skills add mattpocock/skills --skill tdd code-review codebase-design`.
+
 The main agent is the **orchestrator**. It owns the preflight, branch and
 worktree state, integration, validation, independent review, and delivery. An
 **implementer subagent** owns the code for one ticket in one isolated context.
@@ -99,6 +105,8 @@ Use standalone delivery by default when no stack has been requested:
 ### Stacked delivery
 
 Use stacked delivery when the user requests it or the repository explicitly enables it for the current flow. Use the `gh-stack` skill's commands as the operational reference.
+Check for the skill (`npx skills add github/gh-stack --skill gh-stack`) and the
+GitHub CLI extension (`gh extension install github/gh-stack`) before stacking.
 
 Before writing code:
 

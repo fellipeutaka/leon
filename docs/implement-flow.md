@@ -4,12 +4,45 @@ Leon contains downstream variants of Matt Pocock's engineering-flow skills.
 The original idea-to-ship flow remains intact:
 
 ```text
-grill → to-spec → to-tickets → implement → code-review → merge
+grill-with-docs → to-spec → to-tickets → implement → code-review → merge
 ```
 
 The local variants add an explicit delivery layer for GitHub repositories. The
 product specification and issue dependency graph stay separate from branch
 topology.
+
+## Installation and dependencies
+
+Install the Leon variants and the upstream skills they use in the same scope.
+Use the names below to avoid overwriting the variants with upstream versions.
+
+```bash
+npx skills add fellipeutaka/leon --skill setup-matt-pocock-skills ask-matt to-spec to-tickets implement implement-spec
+npx skills add mattpocock/skills --skill tdd code-review codebase-design
+```
+
+Both implementation flows call `tdd` and `code-review`. The TDD skill consults
+`codebase-design` for interface and module decisions. Verify that the
+implementer and reviewer can see these skills in their worktrees.
+
+For interviews, `grill-me` calls `grilling`. The stateful `grill-with-docs`
+also calls `domain-modeling`. These optional skills come from Matt Pocock.
+
+```bash
+npx skills add mattpocock/skills --skill grill-me grill-with-docs grilling domain-modeling
+```
+
+Stacked delivery also needs the GitHub skill and the `gh stack` extension.
+With an authenticated GitHub CLI, install missing components using
+
+```bash
+npx skills add github/gh-stack --skill gh-stack
+gh extension install github/gh-stack
+```
+
+Standalone and integration delivery can run without `gh-stack`. For other
+optional routes in `ask-matt`, check `npx skills add mattpocock/skills --list`
+and install just the desired skills.
 
 ## What differs from Matt's upstream flow
 
@@ -201,7 +234,6 @@ directly and requires one final integration PR; it does not add a PR per ticket.
 ## How to keep the downstream skill current
 
 The local variants are tracked in [`downstream.json`](../downstream.json).
-They are intentionally excluded from `upstream.json`, because the automatic
-sync would overwrite local changes. When Matt's upstream skills change,
-compare the upstream commit recorded there, port relevant improvements into
-the local variants, and update the recorded SHA manually.
+Compare new upstream changes with the recorded revision, port the relevant
+improvements manually, and update the baseline after reviewing the local
+delivery and tracker policies.

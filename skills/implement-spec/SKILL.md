@@ -8,6 +8,12 @@ You have been provided a spec. This spec should have tickets associated with it,
 
 Read `docs/agents/issue-tracker.md` before starting or resuming. Follow its ownership, Project mapping, pause/release procedure, and final PR policy. If tracker configuration is absent, tell the user to run `/setup-matt-pocock-skills`.
 
+Before starting work, check that the implementer and reviewer can access
+`tdd` and `code-review` from `mattpocock/skills`. For interface design, `tdd`
+also consults `codebase-design`. If a required skill is missing, report the
+gap and the installation command for the same agent and scope:
+`npx skills add mattpocock/skills --skill tdd code-review codebase-design`.
+
 The goal is the entire spec implemented on a single **integration branch**, delivered through a **pull request ready for review**. A local branch or pushed commits alone do not complete the work. PR delivery is required regardless of which issue tracker holds the spec and tickets.
 
 The tickets are not a list of steps. They are a **task graph** with blocking relationships between them. This means there is always a **frontier** of tickets which are ready to be grabbed.

@@ -5,8 +5,9 @@ provenance remain in Git. This directory contains documentation only, because
 recursive installers can still discover a retired `SKILL.md` placed here.
 
 Follow the [review policy](../../docs/skill-retirement-review.md) before retiring
-a skill. Custom instructions, best practices, do/don't guidance, and actionable
-workflows remain active, including shadcn-dream.
+a skill. For third-party copies removed during the ownership review,
+see the [catalog migration](../../docs/catalog-migration.md). Their authors
+continue to control distribution and updates.
 
 ## tanstack-hotkeys — 2026-11-05
 
