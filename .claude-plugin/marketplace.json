@@ -37,7 +37,6 @@
       "skills": [
         "./skills/drizzle-orm",
         "./skills/nestjs",
-        "./skills/better-auth",
         "./skills/password-storage",
         "./skills/prisma",
         "./skills/rust"

@@ -464,6 +464,7 @@
       "id": "better-auth",
       "leonSkillDir": "skills/better-auth",
       "leonSkillName": "better-auth",
+      "leonSourceRevision": "d204deb1fa3461d864d845a093c5abf5df728107",
       "package": "better-auth",
       "repositoryId": "better-auth-better-auth",
       "status": "candidate",

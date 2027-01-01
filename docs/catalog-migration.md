@@ -1,9 +1,9 @@
 # Catalog migration
 
 The [previous catalog](https://github.com/fellipeutaka/leon/tree/d204deb1fa3461d864d845a093c5abf5df728107)
-had 77 frontmatter names. Leon keeps 42 skills, including 33 original
+had 77 frontmatter names. Leon keeps 41 skills, including 32 original
 contributions, eight maintained forks and one entry pending attribution.
-The migration removed 32 external copies and three additional skills by
+The migration removed 32 external copies and four additional skills by
 maintainer request. Existing installations remain untouched.
 
 The review compared each skill and its supporting files with its Git history,
@@ -26,7 +26,7 @@ record the evidence for the original contributions at migration time.
 | `tanstack-form`, `tanstack-pacer`, `tanstack-table`, `tanstack-virtual`, `tanstack-db` | Dedicated rules and implementation references introduced in `b6783d0`, `c271190`, `7549130`, `77d44a9` and `b83dd42`. |
 | `tanstack-ai`, `tanstack-react-store`, `zustand` | Local React guides and supporting references in `4cde9d6`, alongside separately identified imports. |
 | `nuqs`, `paraglide-js`, `zod` | URL state, locale and validation guidance developed in `849a325`, `d5cc03e`, `dcfe0c1` and `5744320`. |
-| `better-auth`, `drizzle-orm`, `prisma`, `nestjs` | Integration rules and topic guides added in `99f40dc`, `5701dc3` and `82aa451`. |
+| `drizzle-orm`, `prisma`, `nestjs` | Integration rules and topic guides added in `5701dc3` and `82aa451`. |
 | `design-patterns`, `solid`, `system-design`, `password-storage` | Worked examples and selection guidance in `b46af8a`, `df4840e`, `81ddbde` and `2f69527`. |
 | `ai-repo-setup`, `docs-lookup`, `creating-a-changeset`, `figma-raw-geometry` | Repository setup, dependency discovery, release and geometry workflows in `d3af8f1`, `0e6577a`, `d204deb`, `3a8f711` and `ca0fa4c`. |
 | `bun`, `tauri` | Runtime and IPC guides with supporting examples in `e0adc7d` and `251a702`. |
@@ -47,6 +47,10 @@ provides insufficient evidence of a fork. It remains available pending attributi
 
 ## Removed by maintainer request
 
+- `better-auth` was a local guide added in `99f40dc`. For version-specific
+  documentation, use `docs-lookup`. To install the general guide from the
+  [official Better Auth skills](https://github.com/better-auth/skills), run
+  `npx skills add better-auth/skills --skill better-auth-best-practices`.
 - `elysiajs` adapted [Elysia's skill](https://github.com/elysiajs/skills/tree/8fd8031b83bce42e903ed0e38e6170213876c20e/elysia)
   to prioritize Standard Schema (`b978895`).
 - `hono` expanded [the original CLI guide](https://github.com/yusukebe/hono-skill/tree/ac9de57ed69cde502f666bc76e39a78eb550118e/skills/hono)

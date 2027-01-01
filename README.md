@@ -25,7 +25,7 @@ upstream sync have been retired.
 
 The wider [skills directory](https://www.fellipeutaka.com/skills) is in
 preparation. Until it is live, the [migration record](docs/catalog-migration.md)
-covers the 35 removals, links to known sources and explains why
+covers the 36 removals, links to known sources and explains why
 `rust-expert` remains under review.
 
 Existing installations stay in place. Check the source in your skills lockfile.
@@ -77,7 +77,6 @@ stacked PRs with `gh-stack`, tracker setup, and delivery modes.
 
 | Skill | Description | Origin |
 | --- | --- | --- |
-| [better-auth](skills/better-auth/) | Framework-agnostic TypeScript auth & authorization — email/password, OAuth, passkeys, 2FA, orgs, plugins | Leon |
 | [drizzle-orm](skills/drizzle-orm/) | Drizzle ORM type-safe lightweight TypeScript ORM for SQL databases | Leon |
 | [nestjs](skills/nestjs/) | NestJS best practices for production-ready REST APIs, GraphQL APIs, and microservices | Leon |
 | [password-storage](skills/password-storage/) | Password hashing that resists offline cracking — Argon2id/scrypt/bcrypt/PBKDF2 parameters, pepper, rehash and legacy migration | Leon |

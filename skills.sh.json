@@ -31,7 +31,6 @@
       "skills": [
         "drizzle-orm",
         "nestjs",
-        "better-auth",
         "password-storage",
         "prisma",
         "rust-expert"

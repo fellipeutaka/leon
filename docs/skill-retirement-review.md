@@ -45,7 +45,7 @@ para manter cada uma das 37.
 | Skill mantida | Evidência e motivo |
 | --- | --- |
 | [ai-sdk](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/ai-sdk/SKILL.md) | Instruções para consultar documentação e código da versão instalada; seleção de modelos e composição de agentes. |
-| [better-auth](../skills/better-auth/SKILL.md) | Tabela DO/DON’T, regras de sessão, cookies e configuração de modelos. |
+| [better-auth](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/better-auth/SKILL.md) | Tabela DO/DON’T, regras de sessão, cookies e configuração de modelos. |
 | [composition-patterns](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/composition-patterns/SKILL.md) | Regras de composição, eliminação de boolean props e organização do estado. |
 | [drizzle-orm](../skills/drizzle-orm/references/migrations.md) | Boas práticas de migrations: snapshots, mudanças incrementais e restrição de push em produção. |
 | [elysia](https://github.com/fellipeutaka/leon/blob/d204deb1fa3461d864d845a093c5abf5df728107/skills/elysia/SKILL.md) | Preferência pela biblioteca Standard Schema já adotada e seção Best Practice. |
