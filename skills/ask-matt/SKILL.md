@@ -1,12 +1,16 @@
 ---
 name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+description: Ask which skill or flow fits your situation. Choose between Leon variants and Matt Pocock's upstream skills.
 disable-model-invocation: true
 ---
 
 # Ask Matt
 
-You don't remember every skill, so ask.
+Leon provides `setup-matt-pocock-skills`, `to-spec`, `to-tickets`, `implement`,
+`implement-spec` and this router. Check the skills available to the agent
+before recommending a route. Look up missing optional skills with
+`npx skills add mattpocock/skills --list` and suggest only the required names.
+For stacked PRs, `gh-stack` comes from `github/gh-stack`.
 
 A **flow** is a path through the skills. Most paths run along one **main flow**,
 and two **on-ramps** merge onto it. Everything else is standalone, or a
@@ -180,8 +184,8 @@ Off the main flow entirely.
 - `/grilling` is the interview primitive itself: rounds, the frontier, facts are
   the agent's job and decisions are yours. Reach for it directly only when you
   want the interview with no wrapper around it.
-- `/resolving-merge-conflicts` works an in-progress merge or rebase conflict
-  hunk by hunk, resolving by **intent** traced to each side's primary source.
+- For merge or rebase conflicts, trace the intent of each side to its primary
+  source and resolve each hunk against that evidence.
 - `/prototype` is a small, throwaway program that answers one design question.
   Its answer folds into the real code; keep the prototype as a primary source
   when the implementation issue points to it.

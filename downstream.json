@@ -83,6 +83,18 @@
       },
       "syncPolicy": "manual",
       "reason": "Assigns new PRDs to the driving developer, preserves existing issue identity and ownership, and verifies configured Project membership and initial Status."
+    },
+    {
+      "name": "react-hook-form-zod",
+      "localPath": "skills/react-hook-form-zod",
+      "upstream": {
+        "repo": "jezweb/claude-skills",
+        "branch": "main",
+        "remotePath": "skills/react-hook-form-zod",
+        "sha": "10a1f16679a5aab8e0c2f4d04e8560402f34d04b"
+      },
+      "syncPolicy": "manual",
+      "reason": "Uses the full form object and a separate submit handler throughout the guide, rules, references and templates."
     }
   ]
 }

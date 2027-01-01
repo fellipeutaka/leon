@@ -49,9 +49,9 @@ contexto de execução antes de investigar ou editar:
 
 Normalize `package` para uma lista, mesmo quando o JSON contiver uma string.
 Resolva `LEON_SKILL_DIR(S)` relativo a `LEON_ROOT`. Quando a contribuição tiver
-`leonSourceRevision`, use essa revisão histórica como referência: a skill foi
-aposentada e pode não existir na árvore ativa. Defina `LEON_SOURCE_REVISION`
-com esse campo e leia o conteúdo sem restaurá-lo no catálogo:
+`leonSourceRevision`, use essa revisão histórica como referência. A skill pode ter
+sido aposentada ou transferida para a fonte original. Defina `LEON_SOURCE_REVISION`
+com esse campo e consulte o conteúdo no Git sem restaurá-lo no catálogo.
 
 ```bash
 git -C "$LEON_ROOT" show "$LEON_SOURCE_REVISION:$LEON_SKILL_DIR/SKILL.md"
